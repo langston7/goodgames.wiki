@@ -1,3 +1,3 @@
 Welcome to the goodgames wiki!
 
-Feature List: 
+[Feature List](./feature-list)
