@@ -8,9 +8,9 @@
 ## 2. Hosting on Heroku
 ## 3. Games
 * All users can view games with their respective rating, reviews, comments, description and misc. info
-##4. GamesShelves
+## 4. GamesShelves
 * Logged in users can add games they have played, games they want to play, and games they are currently playing to respective lists
 * Logged in users can create custom shelves to place games in
-##5. Reviews
+## 5. Reviews
 * Logged in users can leave reviews with ratings and comments 
 
