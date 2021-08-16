@@ -2,4 +2,8 @@ Welcome to the goodgames wiki!
 
 ## [Feature List](./feature-list)
 
-[Database Schema](./database-schema)
+List of features needed for the minimum viable product (MVP)
+
+## [Database Schema](./database-schema)
+
+Schema of the PostgreSQL database
