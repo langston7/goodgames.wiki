@@ -1,0 +1,1 @@
+![DB Schema](https://cdn.discordapp.com/attachments/876969050750738462/876969069914509382/unknown.png)
