@@ -20,6 +20,7 @@
 | gameShelfId | integer   | not null                  |
 | gameId      | integer   | not null                  |
 
+
 * `gameShelfId` references `GameShelves` table
 * `gameId` references `Games` table
 
@@ -30,5 +31,19 @@
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
 | userId      | integer   | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 * `userId` references `Users` table
+
+## `Users`
+
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userName       | string    | not null                  |
+| hashedPassword | string    | not null                  |
+| firstName      | string    | not null                  |
+| lastName       | string    | not null                  |
+| created_at     | datetime  | not null                  |
+| updated_at     | datetime  | not null                  |
