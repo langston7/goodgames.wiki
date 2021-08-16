@@ -16,3 +16,6 @@
 * All users can view reviews left on a specific game
 ## 6. Played Status
 * Logged in users will be able to see if a specific game is in one of their main lists: played, currently playing, and want to play
+
+## Bonus:
+* Tag-based recommended list
