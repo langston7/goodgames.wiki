@@ -1,12 +1,12 @@
 # MVP Feature List
-##1. User Creation and login, logout, and guest/demo login
+## 1. User Creation and login, logout, and guest/demo login
 * Users can sign up, login, and logout.
 * Users can use a demo login to try the site
 * Users can't use certain features (such as creating shelves, leaving reviews, rating games, editing/deleting games) without logging in
 * Logged in users are directed to profile page
 * Logged out users are directed to a home page with less community/gameshelf related features (can view games and ratings, etc)
-##2. Hosting on Heroku
-##3. Games
+## 2. Hosting on Heroku
+## 3. Games
 * All users can view games with their respective rating, reviews, comments, description and misc. info
 ##4. GamesShelves
 * Logged in users can add games they have played, games they want to play, and games they are currently playing to respective lists
