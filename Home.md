@@ -1,1 +1,1 @@
-Welcome to the GoodGames wiki!
+Welcome to the goodgames wiki!
