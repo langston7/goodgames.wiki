@@ -47,3 +47,18 @@
 | lastName       | string    | not null                  |
 | created_at     | datetime  | not null                  |
 | updated_at     | datetime  | not null                  |
+
+## `Reviews`
+
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| content        | text      | not null                  |
+| gameId         | integer   | not null                  |
+| userId         | integer   | not null                  |
+| rating         | integer   | not null                  |
+| created_at     | datetime  | not null                  |
+| updated_at     | datetime  | not null                  |
+
+* `gameId` references `Games` table
+* `userId` references `Users` table
