@@ -1,1 +1,34 @@
 ![DB Schema](https://cdn.discordapp.com/attachments/876969050750738462/876969069914509382/unknown.png)
+
+## `Games`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| name        | string    | not null                  |
+| description | string    | not null                  |
+| developer   | string    | not null                  |
+| releaseDate | datetime  | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+## `GamesToGameShelves`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| gameShelfId | integer   | not null                  |
+| gameId      | integer   | not null                  |
+
+* `gameShelfId` references `GameShelves` table
+* `gameId` references `Games` table
+
+## `GameShelves`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| name        | string    | not null                  |
+| userId      | integer   | not null                  |
+
+* `userId` references `Users` table
