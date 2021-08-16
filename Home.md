@@ -1,6 +1,6 @@
 Welcome to the Goodgames wiki! Goodgames is a clone of Goodreads that allows you to view a list of rated video games, create gameshelves to track which games you've played, are currently playing, and want to play, as well as create custom gameshelves. 
 
-# Goodgames - Discover your next favorite game!
+Goodgames - Discover your next favorite game!
 
 ## [Feature List](./feature-list)
 
