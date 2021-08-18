@@ -9,8 +9,8 @@
 | description | string    | not null                  |
 | developer   | string    | not null                  |
 | releaseDate | datetime  | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+| createdAt   | datetime  | not null                  |
+| updatedAt   | datetime  | not null                  |
 
 ## `GamesToGameShelves`
 
@@ -19,6 +19,8 @@
 | id          | integer   | not null, primary key     |
 | gameShelfId | integer   | not null                  |
 | gameId      | integer   | not null                  |
+| createdAt   | datetime  | not null                  |
+| updatedAt   | datetime  | not null                  |
 
 
 * `gameShelfId` references `GameShelves` table
@@ -31,8 +33,8 @@
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
 | userId      | integer   | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+| createdAt   | datetime  | not null                  |
+| updatedAt   | datetime  | not null                  |
 
 * `userId` references `Users` table
 
@@ -45,8 +47,8 @@
 | hashedPassword | string    | not null                  |
 | firstName      | string    | not null                  |
 | lastName       | string    | not null                  |
-| created_at     | datetime  | not null                  |
-| updated_at     | datetime  | not null                  |
+| createdAt      | datetime  | not null                  |
+| updatedAt      | datetime  | not null                  |
 
 ## `Reviews`
 
@@ -57,8 +59,8 @@
 | gameId         | integer   | not null                  |
 | userId         | integer   | not null                  |
 | rating         | integer   | not null                  |
-| created_at     | datetime  | not null                  |
-| updated_at     | datetime  | not null                  |
+| createdAt      | datetime  | not null                  |
+| updatedAt      | datetime  | not null                  |
 
 * `gameId` references `Games` table
 * `userId` references `Users` table
