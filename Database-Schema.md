@@ -5,7 +5,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| name        | string    | not null                  |
+| name        | string    | not null, unique          |
 | description | string    | not null                  |
 | developer   | string    | not null                  |
 | releaseDate | datetime  | not null                  |
@@ -41,7 +41,7 @@
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| userName       | string    | not null                  |
+| userName       | string    | not null, unique          |
 | hashedPassword | string    | not null                  |
 | firstName      | string    | not null                  |
 | lastName       | string    | not null                  |
