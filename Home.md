@@ -6,6 +6,10 @@ Goodgames - Discover your next favorite game!
 
 List of features needed for the minimum viable product (MVP)
 
+## [User Stories](./user-stories)
+
+List of user stories for each feature
+
 ## [Database Schema](./database-schema)
 
 Schema of the PostgreSQL database
