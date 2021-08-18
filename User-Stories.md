@@ -38,8 +38,8 @@
 
 ## Game Shelves
 
-### Manage Game Shelve
-    * As a logged in user I Should be able to add games to different game shelves, to mark them as currently 
+### Manage Game Shelves
+    * As a logged in user I should be able to add games to different game shelves, to mark them as currently 
      playing, has played, or will play.
     * When I'm on /games/:id I can add games to the one of the three shelves or a custom shelf via drop 
     down.
