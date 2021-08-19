@@ -16,7 +16,11 @@
 
 * As an unauthorized user, I want to be able to sign up a new account under a new username and password using a form
   * When I'm on the `/sign-up` page:
-    * I would like to be able to enter a chosen username and preferred password in a form order to create an account with that username and password.
+    * I would like to be able to enter a chosen username and preferred password as well as a first name and last name in a form in order to create an account with that username and password.
+  * When I press the Sign Up button with an empty first name on the Sign Up form:
+    * Then the page will show a validation error of the missing first name field
+  * When I press the Sign Up button with an empty last name on the Sign Up form:
+    * Then the page will show a validation error of the missing last name field
   * When I press the Sign Up button with an empty username on the Sign Up form:
     * Then the page will show a validation error of the missing username field
   * When I press the Sign Up button with a username that already exists in the database:
