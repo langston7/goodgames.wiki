@@ -10,7 +10,7 @@
     * I would like the website to inform me of any validations I failed and
     * Fill any entries with the information added previously except for the password field
   * When I successfully fill out the username and password with valid login criteria
-    * I would like the website to redirect me to the home page '/'
+    * I would like the website to redirect me to the home page `/`
 
 ### User Stories 2 - Sign Up
 
