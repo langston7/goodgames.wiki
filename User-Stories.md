@@ -61,4 +61,15 @@
   * When I click on the button to add a custom game shelf a text box will appear with an add button next to it.
   * When I click the add button with a valid input in the text field a shelf by that name will be added to my game 
      shelves.
+## Reviews/Ratings
+### Create Reviews
+* As a logged in user when I am viewing a game on `/games/:id` 
+  * I can create a new review with a content and rating
+  * When I am viewing a game that I have already created a review for I cannot see the button to add a new review.
+### Edit Reviews 
+* As a logged in user when I am viewing a game on `/games/:id` that I have already reviewed
+  * I can click an edit button to modify the content and rating of my review for that game
+### View Reviews 
+* As a logged in user when I am viewing a game on `/games/:id` that I have already reviewed
+  * I can see a section below that game description showing the content and rating of my review  
 
