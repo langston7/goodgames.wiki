@@ -22,37 +22,39 @@
   * When I press the Sign Up button with a username that already exists in the database:
     * Then the page will show a validation error of the username already existing
   * When I successfully fill out the Sign Up form username and password fields with valid criteria
-    * I would like the website to redirect me to the home page '/'
+    * I would like the website to redirect me to the home page `/`
 
 ### User Stories 3 - Demo User
 
-* As an unregistered and unauthorized user, I want to see a easy to find button on both the /sign-up and /login pages that allows me to continue browsing the site as a guest user, without having to sign up or login
+* As an unregistered and unauthorized user, I want to see a easy to find button on both the `/sign-up` and `/login` pages that allows me to continue browsing the site as a guest user, without having to sign up or login
   * When I click on the demo user button
     * I would like to be logged in as a normal user to test the site's functionality
 
 ### Log Out
-    *As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-    *While on any page of the site:
+
+*As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  *While on any page of the site:
     *I can log out of my account and be redirected to a page displaying the homepage.
-    *So that I can easily log out to keep my information secure.
+      *So that I can easily log out to keep my information secure.
 
-## Game Shelves
+## GameShelves
 
-### Manage Game Shelves
-    * As a logged in user I should be able to add games to different game shelves, to mark them as currently 
-     playing, has played, or will play.
-    * When I'm on /games/:id I can add games to the one of the three shelves or a custom shelf via drop 
+### Manage GameShelves
+
+* As a logged in user I should be able to add games to different game shelves, to mark them as currently 
+     playing, has played, or want to play.
+  * When I'm on `/games/:id` I can add games to the one of the three shelves or a custom shelf via drop 
     down.
-    * When I am on /games I can add games to the three shelves or a custom shelf via drop down for each 
+  * When I am on `/games` I can add games to the three shelves or a custom shelf via drop down for each 
     game.
-    * When I am on /gameshelves/want-to-play I can delete and view my games I want to play.
-    * When I am on /gameshelves/currently-playing I can delete and view my games I am currently playing.
-    * When I am on /gameshelves/have-played I can delete and view my games I have played.
+  * When I am on `/gameshelves/want-to-play` I can delete and view my games I want to play.
+  * When I am on `/gameshelves/currently-playing` I can delete and view my games I am currently playing.
+  * When I am on `/gameshelves/have-played` I can delete and view my games I have played.
  
-### Custom Game Shelves
-    * As a logged in user when I am on /gameshelves I can view a list of my games shelves.
-    * When I am on /gameshelves I can click on the button to add a custom game shelf.
-    * When I click on the button to add a custom game shelf a text box will appear with an add button next to it.
-    * When I click the add button with a valid input in the text field a shelf by that name will be added to my game 
+### Custom GameShelves
+* As a logged in user when I am on `/gameshelves` I can view a list of my games shelves.
+  * When I am on `/gameshelves` I can click on the button to add a custom game shelf.
+  * When I click on the button to add a custom game shelf a text box will appear with an add button next to it.
+  * When I click the add button with a valid input in the text field a shelf by that name will be added to my game 
      shelves.
 
