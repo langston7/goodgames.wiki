@@ -15,7 +15,7 @@
 ### User Stories 2 - Sign Up
 
 * As an unauthorized user, I want to be able to sign up a new account under a new username and password using a form
-  * When I'm on the `/sign-up` page:
+  * When I'm on the `/signup` page:
     * I would like to be able to enter a chosen username and preferred password as well as a first name and last name in a form in order to create an account with that username and password.
   * When I press the Sign Up button with an empty first name on the Sign Up form:
     * Then the page will show a validation error of the missing first name field
@@ -30,7 +30,7 @@
 
 ### User Stories 3 - Demo User
 
-* As an unregistered and unauthorized user, I want to see a easy to find button on both the `/sign-up` and `/login` pages that allows me to continue browsing the site as a guest user, without having to sign up or login
+* As an unregistered and unauthorized user, I want to see a easy to find button on both the `/signup` and `/login` pages that allows me to continue browsing the site as a guest user, without having to sign up or login
   * When I click on the demo user button
     * I would like to be logged in as a normal user to test the site's functionality
 
