@@ -16,7 +16,7 @@
     * `GET /`
 ### Links
   * `GET /games/:id` 
-  * `POST /API/gameshelves/:id/games`
+  * `POST /api/gameshelves/:id/games`
   * `GET /gameshelves`
 ## `/games`
 ### Games
@@ -29,7 +29,7 @@
   * This page will display a game's reviews, rating, title, description, and have a navigation bar  
     * `GET /games/:id`
 ### Links
-  * `POST /API/gameshelves/:id/games`
+  * `POST /api/gameshelves/:id/games`
   * `GET /games/:id/reviews/new`
   * `GET /reviews/:id/edit`
 ## `/games/:id/reviews/new`
