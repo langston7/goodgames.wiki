@@ -23,4 +23,26 @@
 ## `/games/:id`
 ### Game Page
   * This page will display a game's reviews, rating, title, description, and have a navigation bar  
-    * ``
+    * `POST /gameshelves/:id/games`
+    * `POST /games/:id/reviews`
+    * `PUT /games/:id/reviews`
+## `/games/:id/reviews/new`
+### New Reviews
+  * This page will display a form to add a review and rating to a game it will also have the picture and title of the game
+    * `POST /reviews`
+## `/reviews/:id/edit`
+### Edit Reviews
+  * This page will display a form to edit a review with all fields pre-filled with that fields original content 
+    * `PUT /reviews/:id`
+## `/gameshelves`
+### All Gameshelves
+  * This page will display the users gameshelves and all games that are in any of their gameshelves
+    * `GET /gameshelves/:id`
+    * `POST /gameshelves`
+    * `DELETE /gameshelves/:id`
+## `/gameshelves/:id`
+### Gameshelves
+  * This page will display a single gameshelf with all games within that gameshelf listed 
+    * `GET /games/:id`
+    * `GET /games/:id/reviews/new`
+    * `DELETE /gameshelves/:id/games/:id`
