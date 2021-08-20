@@ -49,7 +49,7 @@
 ### Links
   * `/gameshelves/:id`
   * `POST /API/gameshelves`
-  * `DELETE /API/gameshelves/:id` Does this need to be an API route
+  * `DELETE /API/gameshelves/:id`
 ## `/gameshelves/:id`
 ### Gameshelves
   * This page will display a single gameshelf with all games within that gameshelf listed 
