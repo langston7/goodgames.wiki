@@ -15,9 +15,9 @@
   * This page will display two random games, have a navigation bar, and display game shelves. Under each game a link will be displayed that will take the user to that game page. On that navigation bar will be a link to go the game shelves.
     * `GET /`
 ### Links
-    * `/games/:id` 
-    * `POST /API/gameshelves/:id/games`
-    * `/gameshelves`
+  * `/games/:id` 
+  * `POST /API/gameshelves/:id/games`
+  * `/gameshelves`
 ## `/games`
 ### Games
   * This page displays a list of games and being able to click on a game to visit a game page
