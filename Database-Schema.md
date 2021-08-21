@@ -1,4 +1,4 @@
-![DB Schema](https://cdn.discordapp.com/attachments/876969050750738462/876969069914509382/unknown.png)
+![DB Schema](https://cdn.discordapp.com/attachments/861029914253328404/878757112270970890/unknown.png)
 
 ## `Games`
 
