@@ -55,7 +55,7 @@
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| content        | text      | not null                  |
+| content        | text      |                           |
 | gameId         | integer   | not null                  |
 | userId         | integer   | not null                  |
 | rating         | integer   | not null                  |
