@@ -1,4 +1,4 @@
-![DB Schema](https://cdn.discordapp.com/attachments/861029914253328404/878757112270970890/unknown.png)
+![DB Schema](https://cdn.discordapp.com/attachments/876969050750738462/880479756032823306/unknown.png)
 
 ## `Games`
 
@@ -9,6 +9,8 @@
 | description | string    | not null                  |
 | developer   | string    | not null                  |
 | releaseDate | datetime  | not null                  |
+| rating      | numeric   |                           |
+| shelfStatus | string    |                           |
 | createdAt   | datetime  | not null                  |
 | updatedAt   | datetime  | not null                  |
 
