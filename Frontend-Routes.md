@@ -31,7 +31,8 @@
 ### Links
   * `POST /api/gameshelves/:id/games`
   * `GET /games/:id/reviews/new`
-  * `GET /reviews/:id/edit`
+  * `GET /games/:gameId/reviews/:reviewId/edit`
+  * `POST /games/:gameId/reviews/:reviewId/delete`
 ## `/games/:id/reviews/new`
 ### New Reviews
   * This page will display a form to add a review and rating to a game it will also have the picture and title of the game
