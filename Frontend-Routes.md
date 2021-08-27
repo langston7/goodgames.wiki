@@ -12,7 +12,7 @@
     * `POST /signup`
 ## `/`
 ### Homepage
-  * This page will display two random games, have a navigation bar, and display game shelves. Under each game a link will be displayed that will take the user to that game page. On that navigation bar will be a link to go the game shelves.
+  * This page will display a random game recommendation, and the first game in the Currently Playing shelf, if it exists. It will have a navigation bar, and display game shelves. The game recommendation will be a clickable card that will take the user to that game's info page. On that navigation bar will be a link to go the game shelves and games list.
     * `GET /`
 ### Links
   * `GET /games/:id` 
